@@ -4,8 +4,6 @@ theme "mocha"
 
 behaviour {
     position "top-right"
-    stay 6
-    show-at-most 4
     pause-on-hover #true
     appearance "dark"
 }
