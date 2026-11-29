@@ -44,7 +44,7 @@ local host = {}
 hl.on("hyprland.start", function()
 	-- apps started by systemd/D-Bus services (e.g. links from Hokum) get the same theme env
 	hl.exec_cmd(
-		"dbus-update-activation-environment --systemd PATH EDITOR VISUALQT_QPA_PLATFORMTHEME QT_WAYLAND_DISABLE_WINDOWDECORATION XCURSOR_THEME XCURSOR_SIZE HYPRCURSOR_THEME HYPRCURSOR_SIZE"
+		"dbus-update-activation-environment --systemd PATH EDITOR VISUAL QT_QPA_PLATFORMTHEME QT_WAYLAND_DISABLE_WINDOWDECORATION SAL_USE_VCLPLUGIN XCURSOR_THEME XCURSOR_SIZE HYPRCURSOR_THEME HYPRCURSOR_SIZE"
 	)
 
 	-- Wallpaper + accent: awww daemon, then mocha-theme restores the last
@@ -91,6 +91,9 @@ hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 hl.env("QT_WAYLAND_DISABLE_WINDOWDECORATION", "1")
 hl.env("QT_AUTO_SCREEN_SCALE_FACTOR", "1")
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "auto")
+-- LibreOffice: use its Qt6 backend so it takes the qt6ct Mocha palette; the GTK3
+-- backend pairs the solid accent highlight with light text (unreadable headers)
+hl.env("SAL_USE_VCLPLUGIN", "qt6")
 
 -- User tools (same as ~/.zshenv) so desktop entries and binds can run
 -- ~/.local/bin scripts such as t3code-launch. Guarded so reloads don't stack it.
