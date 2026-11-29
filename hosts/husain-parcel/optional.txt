@@ -3,3 +3,4 @@
 tailscale
 docker
 docker-nosudo
+chromium
