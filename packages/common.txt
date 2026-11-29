@@ -74,6 +74,8 @@ yt-dlp
 btop
 discord
 fuse2
+libreoffice-fresh
+hunspell-en_us
 
 # terminal + dev
 zsh
