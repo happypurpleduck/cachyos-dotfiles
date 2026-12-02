@@ -1,0 +1,2 @@
+# MongoDB Compass — official MongoDB GUI (Electron)
+mongodb-compass

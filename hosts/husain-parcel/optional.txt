@@ -4,3 +4,4 @@ tailscale
 docker
 docker-nosudo
 chromium
+mongodb-compass
