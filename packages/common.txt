@@ -62,6 +62,7 @@ ffmpegthumbnailer
 gnome-keyring
 gnome-calculator
 loupe
+pinta
 papers
 file-roller
 baobab
